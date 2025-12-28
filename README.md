@@ -108,7 +108,7 @@ Skill: go-analyzer
 
 ====================================
 ✓ Skill installed: go-analyzer
-Location: ~/.skills-cli/skills/go-analyzer
+Location: .claude/skills/go-analyzer
 Files downloaded: 6
 ====================================
 ```
@@ -213,7 +213,7 @@ skills-cli list --files
 ======================================
 Skills & Commands Inventory
 ======================================
-Repository: ~/.skills-cli/skills
+Repository: .claude/skills
 Generated: 2025-12-27 01:30:45
 
 Summary:

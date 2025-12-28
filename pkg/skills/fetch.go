@@ -11,9 +11,8 @@ import (
 )
 
 const (
-	// GitHub repository configuration
 	RemoteRepo    = "https://github.com/dyammarcano/skills"
-	RemoteRaw     = "https://raw.githubusercontent.com/dyammarcano/skills/main"
+	RemoteRaw     = "https://raw.githubusercontent.com/dyammarcano/skills"
 	RemoteAPI     = "https://api.github.com/repos/dyammarcano/skills"
 	DefaultBranch = "main"
 )
@@ -41,7 +40,7 @@ func FetchSkill(opts FetchOptions) error {
 		opts.Branch = DefaultBranch
 	}
 
-	rawBaseURL := fmt.Sprintf("https://raw.githubusercontent.com/dyammarcano/skills/%s", opts.Branch)
+	rawBaseURL := fmt.Sprintf("%s/%s", RemoteRaw, opts.Branch)
 	apiBaseURL := fmt.Sprintf("%s/contents/skills/%s", RemoteAPI, opts.SkillName)
 
 	fmt.Printf("====================================\n")
